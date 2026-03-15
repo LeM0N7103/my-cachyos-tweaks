@@ -4,6 +4,7 @@ First download these packages:
 pacman -S power-profiles-daemon libluv lua-luv
 pacman -S zram-generator ananicy-cpp cachyos-ananicy-rules inxi
 ```
+Clone the repo and copy the files to the relevant places
 
 Then enable these services
 
